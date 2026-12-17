@@ -283,6 +283,12 @@ The author answered the five points as follows:
   a parent of both in the graph.
 - **The consequences are accepted.** The consequences listed in
   [Holons as the primitive](#holons-as-the-primitive) stand.
+- **The individual adopts principles first.** For one person's decisions,
+  the principles that the person chose decide which sciences count, on the
+  principles' own terms.
+- **The inquiry is theoretical.** It seeks coherence, not empirical proof.
+  Whether the practice works in fact, and where to set thresholds, are
+  outside its scope.
 - **The focus is the epistemic question.** Current work extends the chain of
   reasoning to resolve the epistemic question, not the charter structure. The
   glossary survey in this record waits.
@@ -353,10 +359,11 @@ Earlier records also depend on the executive. The
 the [handoff](handoff.md) lists separation of functions as a fixed
 constraint to review.
 
-## A draft continuation of the chain
+## The continuation of the chain
 
-The author's positions extend the chain past step 71. The following steps
-are a draft in the chain's own form, for the author to revise.
+The author's positions extend the chain past step 71. Steps 72 to 83 were
+drafted from those positions. Steps 84 to 92 record the final round of the
+discussion, in which the chain reached its answer.
 
 ### VIII. Shared protocols as distributed authority
 
@@ -426,6 +433,66 @@ are a draft in the chain's own form, for the author to revise.
     improves judgment where it can show which choices are supported, which
     are conditional and on what, and which get no verdict, and where it can
     form new parents that move choices out of the no-verdict case.
+
+### XII. Good reason for one person
+
+84. A person doesn't learn every science and then adopt principles from the
+    total. The person adopts principles of good reason first, by their own
+    authority. That's immanent authority.
+
+85. The principles then decide which sciences count for that person, and how
+    far. A field that the principles admit is subordinate to them in that
+    person's reasoning. A field that claims their standard while breaking it
+    is pseudoscience for that person.
+
+86. The principles work like the axioms of the person's absolute end. The
+    person holds them with a degree of certainty, not with proof, on the same
+    gradient of reliability as the knowledge they judge.
+
+87. The practice that follows from the principles has these parts:
+
+    - Name the goal as the person's own, not as something reason supplied.
+    - Trace the source of each belief that the decision relies on.
+    - Sort the decision as supported, conditional, or undetermined, and
+      state the assumptions behind a conditional one.
+    - Check that confidence rests on independent sources, not on one source
+      reached by several paths.
+    - Look for a test that moves an undetermined choice into a better
+      category, and decide in advance what evidence would change the
+      person's mind.
+    - Choose an undetermined option by values and risk tolerance, without
+      claiming that it's proven better.
+    - Revise means before ends when results go against expectation.
+    - Never claim more certainty than the sorting supports.
+
+88. Nothing above the person watches the principles. Three things check them
+    from inside the structure:
+
+    - The person can revise them, as an act of will, not as a derivation.
+    - The principles are held to their own terms, which is internal
+      justification. Inconsistent or motivated use breaks them, and anyone
+      who shares them can point that out.
+    - Material actuality answers through consequences. It gives no verdict on
+      whether the principles are right, but it shows where their use fails.
+
+### XIII. Conclusion
+
+89. Good reason can be practiced in good faith without a final authority.
+    A person reasons within declared limits: chosen principles, held to their
+    own terms, sorting each decision by what the principles can settle.
+
+90. This resolves the dilemma in step 44. The person neither abandons
+    practical reason nor imposes an unproven construct as if it were proven.
+
+91. From one person to many, the holonic structure of the charter graph takes
+    over. Shared principles are parent holons of the people and fields that
+    share them, as steps 72 to 83 describe.
+
+92. The inquiry asks for theoretical coherence, not empirical proof. The
+    author ruled on December 17, 2026, that two questions fall outside its
+    scope: whether the practice improves decisions in fact, and where a
+    person should set their acceptance thresholds. Both are practical. This
+    ruling narrows step 71 for this inquiry.
 
 ## A possible test
 
