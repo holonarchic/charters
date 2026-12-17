@@ -251,8 +251,7 @@ strain that strong emergence puts on decomposability.
 
 ## Positions
 
-The author answered the five points as follows. Points 4 and 5 were
-explained and haven't been answered yet.
+The author answered the five points as follows:
 
 - **Lateral correction is implicit arbitration.** Correction between
   siblings has to go through a dialogue in a standard that both accept, such
@@ -267,10 +266,26 @@ explained and haven't been answered yet.
   with a homeowners' association or an informal code among friends. The
   executive and the audit that checks it come from an earlier design, and
   the author wants them removed as framework concepts.
-- **The holon is the primitive.** The Framework's primitive becomes the
-  holon, and a charter becomes one instantiated variant of the holon. The
-  author expects this change to make the structure more expressive and to
-  align it with established ideas.
+- **A gap gets no verdict.** A case that a holon's rules don't settle gets
+  no verdict, and an action in it stays open to dispute. The author prefers
+  this answer to a closure rule.
+- **An insufficient boundary calls for a higher holon.** A boundary that
+  doesn't follow the interactions that matter is a call for arbitration from
+  a higher holon. It extends the no-verdict case.
+- **Holonic architecture is the underlying theory.** The charter is its
+  sociopolitical case: a synthesis of holonic form and cybernetic
+  principles. So the names *charter* and *Social Charter* stay.
+- **Holons keep their established definition.** A tacit holon can hold
+  members, statuses, and a commons, but holons aren't limited to that. The
+  project uses the established definition and doesn't add its own
+  assumptions to it.
+- **Every shared protocol is a parent.** A protocol that two holons share is
+  a parent of both in the graph.
+- **The consequences are accepted.** The consequences listed in
+  [Holons as the primitive](#holons-as-the-primitive) stand.
+- **The focus is the epistemic question.** Current work extends the chain of
+  reasoning to resolve the epistemic question, not the charter structure. The
+  glossary survey in this record waits.
 
 ## Holons as the primitive
 
@@ -338,16 +353,79 @@ Earlier records also depend on the executive. The
 the [handoff](handoff.md) lists separation of functions as a fixed
 constraint to review.
 
-### Questions for the author
+## A draft continuation of the chain
 
-The change leaves these questions open:
+The author's positions extend the chain past step 71. The following steps
+are a draft in the chain's own form, for the author to revise.
 
-- Whether *charter* keeps its name for the written variant, and whether the
-  Social Charter keeps its title
-- Whether tacit holons can hold members, statuses, and a commons, or only
-  some of them
-- Whether point 1 makes every shared protocol a parent in the graph, which
-  would add many parents to every holon
+### VIII. Shared protocols as distributed authority
+
+72. Correction between knowledge systems is never unmediated. It runs
+    through a standard that both systems accept, such as a language, a logic,
+    a measurement procedure, or a rule of evidence. That standard arbitrates.
+
+73. So every shared protocol is a parent holon of the systems that share it.
+    Distributed epistemic authority isn't the absence of a judge. It's many
+    partial judges, each with jurisdiction only over the systems that accept
+    it.
+
+74. This answers the central-authority problem in steps 55 and 56 without
+    contradicting it. No single holon judges the whole mesh, but every
+    relationship that can be judged at all is judged by some shared parent.
+
+75. The regress in steps 57 and 63 doesn't vanish. It becomes visible as the
+    top of the parent graph: the protocols that the most systems share, such
+    as basic logic, perception, and material consequence. These are taken as
+    foundations, which is the foundational horn of the trilemma chosen on
+    purpose.
+
+### IX. The no-verdict case
+
+76. A relationship that no shared parent's rules settle gets no verdict. It
+    stays open to dispute. This is step 62 stated structurally: an absence of
+    a reliable test is the absence of a shared parent with adequate rules.
+
+77. An inadequate boundary is the same case. When the systems that a
+    relationship involves are partitioned in a way that hides the interaction
+    between them, the relationship calls for arbitration from a higher
+    holon, which may not exist yet.
+
+78. A no-verdict case can be resolved only by forming or finding a parent
+    whose rules cover it, such as a new shared method, a translation that
+    both systems accept, or a joint test.
+
+### X. Grades of judgment
+
+79. Coverage by a parent's rules is a matter of degree. The domain in which a
+    shared protocol settles questions has a graded edge, which is the
+    probabilistic belt of step 15.
+
+80. The three conditions of step 51 map onto this structure:
+
+    - Supported preference: a parent that every relevant system shares
+      settles the choice.
+    - Conditional preference: only a parent that some relevant systems don't
+      share settles the choice, so the choice holds under that parent's
+      assumptions.
+    - Undetermined preference: no parent settles the choice. The choice gets
+      no verdict and stays open to dispute.
+
+81. Independence of confirmation, from step 61, gets a structural measure.
+    Systems that agree through the same parent share that parent's errors.
+    Agreement is independent only as far as it comes through different
+    parents.
+
+### XI. The question restated
+
+82. The research question in step 69 becomes more specific: for the
+    decisions involved in seeking opportunity, how much of the decision set
+    falls under shared parents whose rules settle it, how much is
+    conditional, and how much gets no verdict?
+
+83. The practical test in step 71 follows. A distributed epistemic structure
+    improves judgment where it can show which choices are supported, which
+    are conditional and on what, and which get no verdict, and where it can
+    form new parents that move choices out of the no-verdict case.
 
 ## A possible test
 
