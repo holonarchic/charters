@@ -8,8 +8,9 @@ doesn't use the word *holon*, but its charter graph is a holarchy in Arthur
 Koestler's sense (*The Ghost in the Machine*, 1967): every charter is a whole
 with its own objective and a part of one or more parents.
 
-No decisions are recorded here. The record is a proposal for the author to
-accept, revise, or reject.
+The comparison started as a proposal. Later on December 17, 2026, the author
+answered it and proposed making the holon the Framework's primitive. See
+[Positions](#positions) and [Holons as the primitive](#holons-as-the-primitive).
 
 ## Summary
 
@@ -247,6 +248,106 @@ that matter is the open partition problem in the
 [efficiency audit](efficiency-audit.md). The chain adds that the interactions
 might live in dimensions that no current charter represents, which is the
 strain that strong emergence puts on decomposability.
+
+## Positions
+
+The author answered the five points as follows. Points 4 and 5 were
+explained and haven't been answered yet.
+
+- **Lateral correction is implicit arbitration.** Correction between
+  siblings has to go through a dialogue in a standard that both accept, such
+  as a language, empirical evidence, or another epistemic standard. That
+  shared standard arbitrates. So lateral correction doesn't escape
+  arbitration. Its parent can be a protocol that both parties accept instead
+  of an organization.
+- **The domain of arbitration is graded.** A graded domain maps to a
+  decision set through the rules of the higher holon.
+- **The executive and the audit are legacy constructs.** Many holons have no
+  conscious, motivated executive at all, such as a neighbourhood agreement
+  with a homeowners' association or an informal code among friends. The
+  executive and the audit that checks it come from an earlier design, and
+  the author wants them removed as framework concepts.
+- **The holon is the primitive.** The Framework's primitive becomes the
+  holon, and a charter becomes one instantiated variant of the holon. The
+  author expects this change to make the structure more expressive and to
+  align it with established ideas.
+
+## Holons as the primitive
+
+This section maps what the change touches. It's a survey, and the glossary
+hasn't changed.
+
+### What a holon is
+
+Koestler's holon is a stable whole that is also a part, with two tendencies:
+a self-assertive one that keeps it autonomous, and an integrative one that
+makes it function within a larger whole. A charter is a holon whose rules
+are written and adopted. Under the change, the Framework describes holons in
+general, and the charter model describes the written variant.
+
+Other variants include these:
+
+- Holons whose rules are tacit, such as norms, codes among friends, and
+  customs
+- Holons whose rules are protocols, such as a language or a standard of
+  evidence, which point 1 makes into parents for lateral correction
+- Holons whose rules come from material conditions, such as a market or a
+  watershed
+
+### Consequences
+
+The change has the following consequences for the existing construct:
+
+- **Strong emergence moves inside.** The Framework treats the influence of
+  strongly emergent structures, such as norms, panics, and market sentiment,
+  as an outside condition. If tacit holons count, many of those structures
+  are holons, and couplings through them can enter the domain of
+  arbitration. The partition problem also changes, because boundaries no
+  longer come only from founders.
+- **Decomposability needs restating for holons.** The proof relies on
+  enforced constraints, a rule together with a means of detecting and
+  penalizing a breach. Tacit holons enforce through sanctions such as
+  reputation and exclusion, so the definition has to cover enforcement
+  without an enforcer.
+- **Formal legitimacy applies to one variant.** Only holons with written,
+  formal rules can make legitimacy indisputable. A tacit holon's legitimacy
+  rests on immanent authority alone.
+- **Execution becomes a design variant.** With the executive gone as a
+  framework concept, a holon acts through whatever its members and rules
+  produce. An appointed executive, human or AI, is one way to do that.
+
+### Glossary entries affected
+
+The following entries would change. The others mostly need *charter*
+replaced with *holon* where they describe the general structure:
+
+| Group | Entries | Likely change |
+|---|---|---|
+| Primitive | Charter, chartered corporation, charter model, charter graph, nested corporation, personal corporation, Social Charter | Restate around the holon, with the charter as its written variant |
+| Execution | Executive agent, AI executive, hybrid executive, delegation, objective function, stated preference, rules-as-code | Move to design variants of the written holon, or remove |
+| Accountability | Audit, fidelity audit, measurement mechanism, state signal, adaptive management | Move to design variants, or remove |
+| Recourse | Receivership, recourse | Restate without an executive to take over |
+| Principles | Delegation of functions | Remove, or restate as a design option |
+| Coordination | Arbitration, escalation, coordination principle, sibling corporation | Add protocols as parents, and a graded domain |
+| Premise | Decomposability, limit of arbitration | Restate enforcement and the domain of arbitration |
+| Structure | Natural Charter, highest human charter | Decide whether *charter* stays in these names |
+
+Earlier records also depend on the executive. The
+[corrigibility](open-problems.md#corrigibility) and
+[attribution](open-problems.md#attribution-problem) problems assume one, and
+the [handoff](handoff.md) lists separation of functions as a fixed
+constraint to review.
+
+### Questions for the author
+
+The change leaves these questions open:
+
+- Whether *charter* keeps its name for the written variant, and whether the
+  Social Charter keeps its title
+- Whether tacit holons can hold members, statuses, and a commons, or only
+  some of them
+- Whether point 1 makes every shared protocol a parent in the graph, which
+  would add many parents to every holon
 
 ## A possible test
 
