@@ -92,4 +92,4 @@ To check the built site before you publish it, run `npm run preview`.
 
 ## Writing style
 
-Follow the project's writing style rules in [`CLAUDE.md`](../CLAUDE.md).
+Follow the project's writing style rules in [`AGENTS.md`](../AGENTS.md).

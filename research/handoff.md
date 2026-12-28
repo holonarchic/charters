@@ -195,16 +195,5 @@ The author settled these smaller items:
 
 ## Working conventions
 
-Follow these conventions in this project:
-
-- Invoke the `google-style` skill before writing or editing any user-facing
-  text, as `CLAUDE.md` requires.
-- Leave choices that have an established range of options to each charter's
-  design. The framework states only that the choice exists.
-- Record the author's positions, but don't write premise elaborations for
-  them. Offer the literature and the reassessment, then wait for their
-  answer.
-- Commit and push straight to `main`, with no feature branches.
-- After glossary edits, run `npx astro build` in `site/` and check the output
-  for warnings. A YAML value that contains a colon followed by a space needs
-  quotes.
+The project's writing style and working conventions are in
+[`AGENTS.md`](../AGENTS.md).
